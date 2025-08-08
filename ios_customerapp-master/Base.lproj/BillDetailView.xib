@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="18122" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="18093"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="BillDetailView">
+            <connections>
+                <outlet property="amountLabel" destination="dfy-1y-RoL" id="jQP-Sv-O7Q"/>
+                <outlet property="bgView" destination="z0S-xe-ptK" id="5hD-1H-BKm"/>
+                <outlet property="cardButton" destination="veu-hl-0pX" id="wpZ-Zv-Lnd"/>
+                <outlet property="cardView" destination="Jdk-mW-Uau" id="zOG-jR-myO"/>
+                <outlet property="checkBoxButton" destination="P2L-tY-lB6" id="T1S-td-aOt"/>
+                <outlet property="containerView" destination="iN0-l3-epB" id="I5X-sM-cGd"/>
+                <outlet property="descriptionLabel" destination="pzs-7I-JfP" id="QLD-kK-hQ8"/>
+                <outlet property="selectLabel" destination="GBg-Oa-exf" id="d4t-96-DiW"/>
+                <outlet property="stackView" destination="cej-bZ-iIm" id="cea-SK-Reu"/>
+                <outlet property="titleLabel" destination="gud-JU-oc9" id="4WP-YK-rhW"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view contentMode="scaleToFill" id="iN0-l3-epB">
+            <rect key="frame" x="0.0" y="0.0" width="387" height="90"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="z0S-xe-ptK">
+                    <rect key="frame" x="10" y="10" width="367" height="70"/>
+                    <subviews>
+                        <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Jdk-mW-Uau">
+                            <rect key="frame" x="0.0" y="0.0" width="367" height="60"/>
+                            <subviews>
+                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="" textAlignment="natural" lineBreakMode="wordWrap" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="gud-JU-oc9">
+                                    <rect key="frame" x="40" y="10" width="0.0" height="0.0"/>
+                                    <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                    <nil key="textColor"/>
+                                    <nil key="highlightedColor"/>
+                                </label>
+                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="" textAlignment="natural" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="pzs-7I-JfP" userLabel="Snooze Fee Snooze Fee to postpone your EMI by 1 month">
+                                    <rect key="frame" x="40" y="12" width="190.5" height="0.0"/>
+                                    <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                    <nil key="textColor"/>
+                                    <nil key="highlightedColor"/>
+                                </label>
+                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="dfy-1y-RoL">
+                                    <rect key="frame" x="327" y="30" width="0.0" height="0.0"/>
+                                    <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                    <nil key="textColor"/>
+                                    <nil key="highlightedColor"/>
+                                </label>
+                                <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="P2L-tY-lB6">
+                                    <rect key="frame" x="10" y="20" width="20" height="20"/>
+                                    <constraints>
+                                        <constraint firstAttribute="width" constant="20" id="0Yl-Am-Paf"/>
+                                        <constraint firstAttribute="height" constant="20" id="OqP-L7-kyq"/>
+                                    </constraints>
+                                    <fontDescription key="fontDescription" type="system" pointSize="13"/>
+                                    <inset key="titleEdgeInsets" minX="5" minY="0.0" maxX="5" maxY="0.0"/>
+                                    <state key="normal" image="checkoff"/>
+                                    <state key="selected" image="check_box_checked"/>
+                                    <connections>
+                                        <action selector="checkBoxButtonClicked:" destination="-1" eventType="touchUpInside" id="7l8-sK-VNS"/>
+                                    </connections>
+                                </button>
+                                <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="right" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="veu-hl-0pX">
+                                    <rect key="frame" x="40" y="0.0" width="327" height="60"/>
+                                    <constraints>
+                                        <constraint firstAttribute="height" constant="60" id="v4Q-yG-5s6"/>
+                                    </constraints>
+                                    <inset key="imageEdgeInsets" minX="5" minY="0.0" maxX="10" maxY="0.0"/>
+                                    <state key="normal" image="downarrow"/>
+                                    <state key="selected" image="uparrow"/>
+                                    <connections>
+                                        <action selector="cardButtonClicked:" destination="-1" eventType="touchUpInside" id="e8O-Z5-kZa"/>
+                                    </connections>
+                                </button>
+                            </subviews>
+                            <constraints>
+                                <constraint firstItem="veu-hl-0pX" firstAttribute="top" secondItem="Jdk-mW-Uau" secondAttribute="top" id="0NA-ig-fUI"/>
+                                <constraint firstAttribute="height" constant="60" id="0uP-wR-57D"/>
+                                <constraint firstItem="pzs-7I-JfP" firstAttribute="leading" secondItem="P2L-tY-lB6" secondAttribute="trailing" constant="10" id="CWM-ot-KAd"/>
+                                <constraint firstItem="dfy-1y-RoL" firstAttribute="leading" relation="greaterThanOrEqual" secondItem="gud-JU-oc9" secondAttribute="trailing" constant="5" id="GAA-mL-g1j"/>
+                                <constraint firstItem="pzs-7I-JfP" firstAttribute="top" secondItem="gud-JU-oc9" secondAttribute="bottom" constant="2" id="GDg-j5-yg6"/>
+                                <constraint firstItem="gud-JU-oc9" firstAttribute="leading" secondItem="P2L-tY-lB6" secondAttribute="trailing" constant="10" id="JXH-HC-Seu"/>
+                                <constraint firstItem="veu-hl-0pX" firstAttribute="leading" secondItem="Jdk-mW-Uau" secondAttribute="leading" constant="40" id="Meq-cN-qe2"/>
+                                <constraint firstItem="P2L-tY-lB6" firstAttribute="centerY" secondItem="Jdk-mW-Uau" secondAttribute="centerY" id="OlG-k9-y2k"/>
+                                <constraint firstItem="gud-JU-oc9" firstAttribute="top" secondItem="Jdk-mW-Uau" secondAttribute="top" constant="10" id="Q5H-aF-ZkU"/>
+                                <constraint firstAttribute="trailing" secondItem="dfy-1y-RoL" secondAttribute="trailing" constant="40" id="TR7-Pu-o6D"/>
+                                <constraint firstAttribute="bottom" secondItem="veu-hl-0pX" secondAttribute="bottom" id="TTW-as-wwa"/>
+                                <constraint firstAttribute="trailing" secondItem="veu-hl-0pX" secondAttribute="trailing" id="VmE-iA-hpt"/>
+                                <constraint firstItem="P2L-tY-lB6" firstAttribute="leading" secondItem="Jdk-mW-Uau" secondAttribute="leading" constant="10" id="m2c-6k-KFT"/>
+                                <constraint firstItem="dfy-1y-RoL" firstAttribute="centerY" secondItem="Jdk-mW-Uau" secondAttribute="centerY" id="up4-lV-QQp"/>
+                                <constraint firstItem="pzs-7I-JfP" firstAttribute="width" secondItem="veu-hl-0pX" secondAttribute="width" multiplier="0.583106" id="x4R-Q4-AAH"/>
+                            </constraints>
+                        </view>
+                        <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="cej-bZ-iIm">
+                            <rect key="frame" x="0.0" y="60" width="367" height="10"/>
+                            <subviews>
+                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="" textAlignment="natural" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="GBg-Oa-exf" customClass="EdgeInsetLabel" customModule="StashFin" customModuleProvider="target">
+                                    <rect key="frame" x="0.0" y="0.0" width="367" height="10"/>
+                                    <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                    <nil key="textColor"/>
+                                    <nil key="highlightedColor"/>
+                                </label>
+                            </subviews>
+                        </stackView>
+                    </subviews>
+                    <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    <constraints>
+                        <constraint firstItem="Jdk-mW-Uau" firstAttribute="top" secondItem="z0S-xe-ptK" secondAttribute="top" id="2yW-K7-7XR"/>
+                        <constraint firstAttribute="trailing" secondItem="Jdk-mW-Uau" secondAttribute="trailing" id="3w8-vb-8hN"/>
+                        <constraint firstItem="cej-bZ-iIm" firstAttribute="leading" secondItem="z0S-xe-ptK" secondAttribute="leading" id="aQz-D4-Ur9"/>
+                        <constraint firstAttribute="trailing" secondItem="cej-bZ-iIm" secondAttribute="trailing" id="fEO-sx-tAS"/>
+                        <constraint firstAttribute="bottom" secondItem="cej-bZ-iIm" secondAttribute="bottom" id="rFP-Pk-A09"/>
+                        <constraint firstItem="Jdk-mW-Uau" firstAttribute="leading" secondItem="z0S-xe-ptK" secondAttribute="leading" id="ul6-Pc-ZgD"/>
+                        <constraint firstItem="cej-bZ-iIm" firstAttribute="top" secondItem="Jdk-mW-Uau" secondAttribute="bottom" id="y3q-1H-lid"/>
+                    </constraints>
+                </view>
+            </subviews>
+            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <constraints>
+                <constraint firstItem="z0S-xe-ptK" firstAttribute="top" secondItem="iN0-l3-epB" secondAttribute="top" constant="10" id="Acm-iN-EPe"/>
+                <constraint firstAttribute="trailing" secondItem="z0S-xe-ptK" secondAttribute="trailing" constant="10" id="JrG-fW-V27"/>
+                <constraint firstItem="z0S-xe-ptK" firstAttribute="leading" secondItem="iN0-l3-epB" secondAttribute="leading" constant="10" id="TRi-MX-5ZC"/>
+                <constraint firstAttribute="bottom" secondItem="z0S-xe-ptK" secondAttribute="bottom" constant="10" id="Tqn-u2-u6n"/>
+            </constraints>
+            <freeformSimulatedSizeMetrics key="simulatedDestinationMetrics"/>
+            <point key="canvasLocation" x="-83.333333333333343" y="-118.52678571428571"/>
+        </view>
+    </objects>
+    <designables>
+        <designable name="GBg-Oa-exf"/>
+    </designables>
+    <resources>
+        <image name="check_box_checked" width="31.5" height="32"/>
+        <image name="checkoff" width="16" height="16"/>
+        <image name="downarrow" width="15" height="9"/>
+        <image name="uparrow" width="15" height="9"/>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

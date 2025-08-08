@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="23" height="21.766" viewBox="0 0 23 21.766">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_6637" data-name="Rectangle 6637" width="13.415" height="10.766" fill="#626262"/>
+    </clipPath>
+  </defs>
+  <g id="Group_21764" data-name="Group 21764" transform="translate(-34 -354.234)">
+    <g id="Group_21763" data-name="Group 21763" transform="translate(-2077.249 13756)">
+      <g id="Group_21523" data-name="Group 21523" transform="translate(2116 -13401.766)">
+        <g id="Group_21522" data-name="Group 21522" clip-path="url(#clip-path)">
+          <path id="Path_7670" data-name="Path 7670" d="M12.23,97.43H1.185A1.151,1.151,0,0,1,0,96.32V90.6a1.151,1.151,0,0,1,1.185-1.11h9.148a.206.206,0,1,1,0,.411H1.185a.725.725,0,0,0-.747.7V96.32a.725.725,0,0,0,.747.7H12.23a.725.725,0,0,0,.747-.7V90.6a.725.725,0,0,0-.747-.7H10.242a.206.206,0,1,1,0-.411H12.23a1.151,1.151,0,0,1,1.185,1.11V96.32a1.151,1.151,0,0,1-1.185,1.11" transform="translate(0 -86.665)" fill="#626262"/>
+          <path id="Path_7671" data-name="Path 7671" d="M107.341,140.4H97.65a.206.206,0,1,1,0-.411h9.472v-1.4h-3.471a.206.206,0,1,1,0-.411h3.69a.213.213,0,0,1,.219.205v1.81a.213.213,0,0,1-.219.205" transform="translate(-94.145 -133.818)" fill="#626262"/>
+          <path id="Path_7672" data-name="Path 7672" d="M1.9,140.4H.219A.213.213,0,0,1,0,140.2v-1.81a.213.213,0,0,1,.219-.205H9.886a.206.206,0,1,1,0,.411H.438v1.4H4.013a.206.206,0,1,1,0,.411" transform="translate(0 -133.818)" fill="#626262"/>
+          <path id="Path_7673" data-name="Path 7673" d="M266.429,243.33h-2.463a.4.4,0,0,1-.412-.386v-1.018a.4.4,0,0,1,.412-.386h2.463a.4.4,0,0,1,.412.386v1.018a.4.4,0,0,1-.412.386m-2.437-.411H266.4v-.969h-2.411Z" transform="translate(-254.666 -233.908)" fill="#626262"/>
+          <path id="Path_7674" data-name="Path 7674" d="M127.242,285.624h-3.815a.206.206,0,1,1,0-.411h3.815a.206.206,0,1,1,0,.411" transform="translate(-119.053 -276.202)" fill="#626262"/>
+          <path id="Path_7675" data-name="Path 7675" d="M159.762,256.986h-2.68a.206.206,0,1,1,0-.411h2.68a.206.206,0,1,1,0,.411" transform="translate(-151.573 -248.469)" fill="#626262"/>
+        </g>
+      </g>
+    </g>
+    <g id="Rectangle_6700" data-name="Rectangle 6700" transform="translate(34 364)" fill="#fff" stroke="#707070" stroke-width="0.75">
+      <rect width="23" height="9" rx="2" stroke="none"/>
+      <rect x="0.375" y="0.375" width="22.25" height="8.25" rx="1.625" fill="none"/>
+    </g>
+    <text id="_" data-name="******" transform="translate(35 374)" fill="#707070" font-size="10" font-family="HelveticaNeue, Helvetica Neue"><tspan x="0" y="0">******</tspan></text>
+  </g>
+</svg>

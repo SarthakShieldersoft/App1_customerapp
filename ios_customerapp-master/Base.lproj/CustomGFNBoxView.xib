@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="21701" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="21679"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="CustomGFNBoxView" customModule="Stashfin" customModuleProvider="target">
+            <connections>
+                <outlet property="amtBreakUpCellView" destination="yG2-YN-IxJ" id="7nV-hL-fmr"/>
+                <outlet property="cardView" destination="nuA-WT-gpZ" id="jQB-0y-zgh"/>
+                <outlet property="containerVw" destination="iN0-l3-epB" id="vE6-R0-d6q"/>
+                <outlet property="expandOrCollapsebtn" destination="xQb-3K-E2l" id="x5d-mx-TEV"/>
+                <outlet property="mainStackView" destination="Jbx-DP-P4J" id="AbO-3M-gcV"/>
+                <outlet property="topLbl" destination="Lic-00-Gmh" id="93R-7Y-J19"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view contentMode="scaleToFill" id="iN0-l3-epB">
+            <rect key="frame" x="0.0" y="0.0" width="393" height="400"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="nuA-WT-gpZ">
+                    <rect key="frame" x="20" y="20" width="353" height="360"/>
+                    <subviews>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="" textAlignment="natural" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Lic-00-Gmh">
+                            <rect key="frame" x="10" y="10" width="333" height="0.0"/>
+                            <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                            <nil key="textColor"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                        <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="yG2-YN-IxJ">
+                            <rect key="frame" x="0.0" y="20" width="353" height="340"/>
+                            <subviews>
+                                <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="Jbx-DP-P4J">
+                                    <rect key="frame" x="0.0" y="0.0" width="353" height="300"/>
+                                </stackView>
+                                <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="xQb-3K-E2l">
+                                    <rect key="frame" x="161.66666666666666" y="305" width="30" height="30"/>
+                                    <constraints>
+                                        <constraint firstAttribute="height" constant="30" id="aQ4-2C-eRU"/>
+                                    </constraints>
+                                    <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                    <state key="normal">
+                                        <color key="titleColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                    </state>
+                                    <connections>
+                                        <action selector="showBreakUpAction:" destination="-1" eventType="touchUpInside" id="PVP-Mh-6un"/>
+                                    </connections>
+                                </button>
+                            </subviews>
+                            <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                            <constraints>
+                                <constraint firstAttribute="trailing" secondItem="Jbx-DP-P4J" secondAttribute="trailing" id="0ob-ye-aJm"/>
+                                <constraint firstItem="xQb-3K-E2l" firstAttribute="top" secondItem="Jbx-DP-P4J" secondAttribute="bottom" constant="5" id="5kl-E7-d85"/>
+                                <constraint firstItem="xQb-3K-E2l" firstAttribute="centerX" secondItem="yG2-YN-IxJ" secondAttribute="centerX" id="7Cv-rV-HC6"/>
+                                <constraint firstItem="Jbx-DP-P4J" firstAttribute="top" secondItem="yG2-YN-IxJ" secondAttribute="top" id="D6k-L2-lK1"/>
+                                <constraint firstAttribute="bottom" secondItem="xQb-3K-E2l" secondAttribute="bottom" constant="5" id="GCb-aM-6f3"/>
+                                <constraint firstItem="xQb-3K-E2l" firstAttribute="leading" relation="greaterThanOrEqual" secondItem="yG2-YN-IxJ" secondAttribute="leading" constant="20" id="qZI-rf-qSQ"/>
+                                <constraint firstItem="Jbx-DP-P4J" firstAttribute="leading" secondItem="yG2-YN-IxJ" secondAttribute="leading" id="t9B-9B-Vi4"/>
+                            </constraints>
+                        </view>
+                    </subviews>
+                    <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    <constraints>
+                        <constraint firstItem="yG2-YN-IxJ" firstAttribute="top" secondItem="Lic-00-Gmh" secondAttribute="bottom" constant="10" id="ENt-Xc-adA"/>
+                        <constraint firstItem="Lic-00-Gmh" firstAttribute="top" secondItem="nuA-WT-gpZ" secondAttribute="top" constant="10" id="P6V-nX-H0a"/>
+                        <constraint firstAttribute="bottom" secondItem="yG2-YN-IxJ" secondAttribute="bottom" id="Pwn-h9-4qb"/>
+                        <constraint firstAttribute="trailing" secondItem="Lic-00-Gmh" secondAttribute="trailing" constant="10" id="XgQ-Li-eGv"/>
+                        <constraint firstItem="yG2-YN-IxJ" firstAttribute="leading" secondItem="nuA-WT-gpZ" secondAttribute="leading" id="Ztt-03-7eh"/>
+                        <constraint firstAttribute="trailing" secondItem="yG2-YN-IxJ" secondAttribute="trailing" id="lWB-Xb-1rQ"/>
+                        <constraint firstItem="Lic-00-Gmh" firstAttribute="leading" secondItem="nuA-WT-gpZ" secondAttribute="leading" constant="10" id="yPD-hi-9rT"/>
+                    </constraints>
+                </view>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="vUN-kp-3ea"/>
+            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <constraints>
+                <constraint firstAttribute="trailing" secondItem="nuA-WT-gpZ" secondAttribute="trailing" constant="20" id="5hK-ho-rD4"/>
+                <constraint firstAttribute="bottom" secondItem="nuA-WT-gpZ" secondAttribute="bottom" constant="20" id="IQE-sX-nWr"/>
+                <constraint firstItem="nuA-WT-gpZ" firstAttribute="leading" secondItem="iN0-l3-epB" secondAttribute="leading" constant="20" id="LOf-eX-xvs"/>
+                <constraint firstItem="nuA-WT-gpZ" firstAttribute="top" secondItem="iN0-l3-epB" secondAttribute="top" constant="20" id="UWe-50-KfJ"/>
+            </constraints>
+            <freeformSimulatedSizeMetrics key="simulatedDestinationMetrics"/>
+            <point key="canvasLocation" x="103.05343511450381" y="20.422535211267608"/>
+        </view>
+    </objects>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

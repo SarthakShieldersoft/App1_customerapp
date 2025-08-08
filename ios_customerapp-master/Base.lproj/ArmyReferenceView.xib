@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="21507" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="21505"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="ArmyReferenceView" customModule="StashFin" customModuleProvider="target">
+            <connections>
+                <outlet property="cardView" destination="c2O-7V-6wW" id="mT4-zu-T1W"/>
+                <outlet property="containerView" destination="PVJ-aG-Bg0" id="tzn-m8-3a4"/>
+                <outlet property="mobileView" destination="vb3-ZR-Xwh" id="ejO-v2-sR3"/>
+                <outlet property="nameView" destination="T2D-cd-6Qk" id="Oof-WF-bdh"/>
+                <outlet property="relationshipLOV" destination="J3E-6n-ArV" id="94n-ty-zea"/>
+                <outlet property="titleLabel" destination="A2N-2B-P2l" id="vee-s3-gho"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view contentMode="scaleToFill" id="PVJ-aG-Bg0">
+            <rect key="frame" x="0.0" y="0.0" width="387" height="533"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="c2O-7V-6wW">
+                    <rect key="frame" x="0.0" y="0.0" width="387" height="533"/>
+                    <subviews>
+                        <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="VsK-JE-BEf">
+                            <rect key="frame" x="0.0" y="0.0" width="387" height="308"/>
+                            <subviews>
+                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="" textAlignment="natural" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="A2N-2B-P2l" customClass="EdgeInsetLabel" customModule="StashFin" customModuleProvider="target">
+                                    <rect key="frame" x="0.0" y="0.0" width="195" height="308"/>
+                                    <constraints>
+                                        <constraint firstAttribute="width" constant="195" id="tsW-J3-cIp"/>
+                                    </constraints>
+                                    <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                    <nil key="textColor"/>
+                                    <nil key="highlightedColor"/>
+                                    <userDefinedRuntimeAttributes>
+                                        <userDefinedRuntimeAttribute type="number" keyPath="leftTextInset">
+                                            <real key="value" value="15"/>
+                                        </userDefinedRuntimeAttribute>
+                                        <userDefinedRuntimeAttribute type="number" keyPath="topTextInset">
+                                            <real key="value" value="7"/>
+                                        </userDefinedRuntimeAttribute>
+                                        <userDefinedRuntimeAttribute type="number" keyPath="bottomTextInset">
+                                            <real key="value" value="7"/>
+                                        </userDefinedRuntimeAttribute>
+                                    </userDefinedRuntimeAttributes>
+                                </label>
+                            </subviews>
+                            <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                            <constraints>
+                                <constraint firstItem="A2N-2B-P2l" firstAttribute="leading" secondItem="VsK-JE-BEf" secondAttribute="leading" id="ij3-zo-dlh"/>
+                                <constraint firstItem="A2N-2B-P2l" firstAttribute="top" secondItem="VsK-JE-BEf" secondAttribute="top" id="kMN-D0-Lhn"/>
+                                <constraint firstAttribute="bottom" secondItem="A2N-2B-P2l" secondAttribute="bottom" id="rr1-ji-kKp"/>
+                            </constraints>
+                        </view>
+                        <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="YFW-Wl-RKO">
+                            <rect key="frame" x="0.0" y="308" width="387" height="225"/>
+                            <subviews>
+                                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="J3E-6n-ArV" customClass="LOVFieldView" customModule="StashFin" customModuleProvider="target">
+                                    <rect key="frame" x="0.0" y="0.0" width="387" height="75"/>
+                                    <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                    <constraints>
+                                        <constraint firstAttribute="height" constant="75" placeholder="YES" id="doC-RQ-NwY"/>
+                                    </constraints>
+                                </view>
+                                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="vb3-ZR-Xwh" customClass="CustomTextFieldView" customModule="StashFin" customModuleProvider="target">
+                                    <rect key="frame" x="0.0" y="75" width="387" height="75"/>
+                                    <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                    <constraints>
+                                        <constraint firstAttribute="height" constant="75" placeholder="YES" id="g5B-la-yFP"/>
+                                    </constraints>
+                                </view>
+                                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="T2D-cd-6Qk" customClass="CustomTextFieldView" customModule="StashFin" customModuleProvider="target">
+                                    <rect key="frame" x="0.0" y="150" width="387" height="75"/>
+                                    <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                    <constraints>
+                                        <constraint firstAttribute="height" constant="75" placeholder="YES" id="E9e-b6-JXf"/>
+                                    </constraints>
+                                </view>
+                            </subviews>
+                        </stackView>
+                    </subviews>
+                    <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    <constraints>
+                        <constraint firstItem="YFW-Wl-RKO" firstAttribute="top" secondItem="VsK-JE-BEf" secondAttribute="bottom" id="09X-uY-vBu"/>
+                        <constraint firstItem="VsK-JE-BEf" firstAttribute="top" secondItem="c2O-7V-6wW" secondAttribute="top" id="92L-As-GQp"/>
+                        <constraint firstAttribute="bottom" secondItem="YFW-Wl-RKO" secondAttribute="bottom" id="Phj-86-jjq"/>
+                        <constraint firstItem="VsK-JE-BEf" firstAttribute="leading" secondItem="c2O-7V-6wW" secondAttribute="leading" id="RJ6-93-pfd"/>
+                        <constraint firstAttribute="trailing" secondItem="YFW-Wl-RKO" secondAttribute="trailing" id="avg-DH-shj"/>
+                        <constraint firstAttribute="trailing" secondItem="VsK-JE-BEf" secondAttribute="trailing" id="gBw-YD-rb9"/>
+                        <constraint firstItem="YFW-Wl-RKO" firstAttribute="leading" secondItem="c2O-7V-6wW" secondAttribute="leading" id="jBw-EW-fQU"/>
+                    </constraints>
+                </view>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="amB-GR-KJF"/>
+            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <constraints>
+                <constraint firstItem="c2O-7V-6wW" firstAttribute="top" secondItem="PVJ-aG-Bg0" secondAttribute="top" id="1fy-wz-sXJ"/>
+                <constraint firstAttribute="bottom" secondItem="c2O-7V-6wW" secondAttribute="bottom" id="M6W-Ee-rma"/>
+                <constraint firstAttribute="trailing" secondItem="c2O-7V-6wW" secondAttribute="trailing" id="UNr-Bd-bsq"/>
+                <constraint firstItem="c2O-7V-6wW" firstAttribute="leading" secondItem="PVJ-aG-Bg0" secondAttribute="leading" id="xdL-RJ-Eji"/>
+            </constraints>
+            <freeformSimulatedSizeMetrics key="simulatedDestinationMetrics"/>
+            <point key="canvasLocation" x="-83.333333333333343" y="11.71875"/>
+        </view>
+    </objects>
+    <designables>
+        <designable name="A2N-2B-P2l"/>
+    </designables>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

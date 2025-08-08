@@ -1,0 +1,50 @@
+{
+  "pins" : [
+    {
+      "identity" : "bond",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/DeclarativeHub/Bond",
+      "state" : {
+        "revision" : "146943c0bc03a93c48fb6c57db4e39f4b38ba74b",
+        "version" : "7.8.1"
+      }
+    },
+    {
+      "identity" : "differ",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/tonyarnold/Differ.git",
+      "state" : {
+        "revision" : "5520fda947f1f9777a806389c2ba587219bc0538",
+        "version" : "1.4.6"
+      }
+    },
+    {
+      "identity" : "facebook-ios-sdk",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/facebook/facebook-ios-sdk",
+      "state" : {
+        "revision" : "7fd8a930a5b2c940a22efafe0e214ed0df671312",
+        "version" : "15.1.0"
+      }
+    },
+    {
+      "identity" : "reactivekit",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/DeclarativeHub/ReactiveKit.git",
+      "state" : {
+        "revision" : "dfb63f820aa54946c4cbcbe1b6024863a143d3a2",
+        "version" : "3.19.1"
+      }
+    },
+    {
+      "identity" : "ymchatbot-ios",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/yellowmessenger/YMChatbot-iOS.git",
+      "state" : {
+        "revision" : "6d8e424bb3d9dafa73ae1b5a5e538a6b89ac8286",
+        "version" : "1.9.0"
+      }
+    }
+  ],
+  "version" : 2
+}

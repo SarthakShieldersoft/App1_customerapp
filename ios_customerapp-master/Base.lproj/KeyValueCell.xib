@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="15705" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="15706"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="KeyValueCell" customModule="mCAS" customModuleProvider="target"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view contentMode="scaleToFill" id="iN0-l3-epB" customClass="KeyValueCell" customModule="mCAS" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="414" height="30"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="ZW2-LS-5Pe">
+                    <rect key="frame" x="15" y="3" width="165.5" height="24"/>
+                    <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                    <nil key="textColor"/>
+                    <nil key="highlightedColor"/>
+                </label>
+                <label opaque="NO" clipsSubviews="YES" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="" lineBreakMode="clip" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Pna-ab-uTZ" customClass="EdgeInsetLabel" customModule="mCAS" customModuleProvider="target">
+                    <rect key="frame" x="185.5" y="3" width="0.0" height="24"/>
+                    <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="0.0" colorSpace="custom" customColorSpace="sRGB"/>
+                    <fontDescription key="fontDescription" type="system" pointSize="12"/>
+                    <nil key="textColor"/>
+                    <nil key="highlightedColor"/>
+                </label>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="ncK-ax-QcM">
+                    <rect key="frame" x="15" y="29" width="384" height="1"/>
+                    <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="1" id="czw-IN-8dE"/>
+                    </constraints>
+                </view>
+            </subviews>
+            <color key="backgroundColor" red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+            <constraints>
+                <constraint firstItem="ncK-ax-QcM" firstAttribute="leading" secondItem="iN0-l3-epB" secondAttribute="leading" constant="15" id="6em-Mx-9XJ"/>
+                <constraint firstItem="ZW2-LS-5Pe" firstAttribute="width" secondItem="iN0-l3-epB" secondAttribute="width" multiplier="0.4" id="B6u-pD-zqO"/>
+                <constraint firstItem="ZW2-LS-5Pe" firstAttribute="leading" secondItem="iN0-l3-epB" secondAttribute="leading" constant="15" id="Gkn-Zz-Rn8"/>
+                <constraint firstAttribute="trailing" relation="greaterThanOrEqual" secondItem="Pna-ab-uTZ" secondAttribute="trailing" constant="15" id="MdU-Xy-IPG"/>
+                <constraint firstItem="ncK-ax-QcM" firstAttribute="top" secondItem="Pna-ab-uTZ" secondAttribute="bottom" constant="2" id="OkG-3t-gDP"/>
+                <constraint firstItem="ZW2-LS-5Pe" firstAttribute="centerY" secondItem="iN0-l3-epB" secondAttribute="centerY" id="QBW-1s-gTv"/>
+                <constraint firstAttribute="trailing" secondItem="ncK-ax-QcM" secondAttribute="trailing" constant="15" id="TcW-yN-dPU"/>
+                <constraint firstItem="Pna-ab-uTZ" firstAttribute="centerY" secondItem="iN0-l3-epB" secondAttribute="centerY" id="ZU0-Ai-znO"/>
+                <constraint firstItem="Pna-ab-uTZ" firstAttribute="leading" secondItem="ZW2-LS-5Pe" secondAttribute="trailing" constant="5" id="alV-JX-M2Z"/>
+                <constraint firstItem="ncK-ax-QcM" firstAttribute="top" secondItem="ZW2-LS-5Pe" secondAttribute="bottom" constant="2" id="ljj-Md-o0O"/>
+                <constraint firstItem="vUN-kp-3ea" firstAttribute="bottom" secondItem="ncK-ax-QcM" secondAttribute="bottom" id="nyh-7g-CqG"/>
+                <constraint firstItem="ncK-ax-QcM" firstAttribute="top" relation="greaterThanOrEqual" secondItem="iN0-l3-epB" secondAttribute="top" constant="29" id="yKi-nG-QAy"/>
+            </constraints>
+            <freeformSimulatedSizeMetrics key="simulatedDestinationMetrics"/>
+            <viewLayoutGuide key="safeArea" id="vUN-kp-3ea"/>
+            <connections>
+                <outlet property="keyLabel" destination="ZW2-LS-5Pe" id="EZR-zk-nPB"/>
+                <outlet property="keyLabelWidth" destination="B6u-pD-zqO" id="RLR-XW-RWC"/>
+                <outlet property="separatorView" destination="ncK-ax-QcM" id="6bz-HL-CXZ"/>
+                <outlet property="valueLabel" destination="Pna-ab-uTZ" id="KSk-3d-Fcs"/>
+            </connections>
+            <point key="canvasLocation" x="137.68115942028987" y="-97.767857142857139"/>
+        </view>
+    </objects>
+</document>

@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="17506" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="17505"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="ScratchCardPopup" customModule="StashFin" customModuleProvider="target"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view contentMode="scaleToFill" id="iN0-l3-epB" customClass="ScratchCardPopup" customModule="StashFin" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="414" height="626"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="kS4-J0-2ck">
+                    <rect key="frame" x="354" y="55" width="50" height="50"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="50" id="eci-lx-DnB"/>
+                        <constraint firstAttribute="width" constant="50" id="soG-hc-p7i"/>
+                    </constraints>
+                    <state key="normal" image="cross_white">
+                        <color key="titleColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    </state>
+                    <connections>
+                        <action selector="cancelButtonClicked:" destination="iN0-l3-epB" eventType="touchUpInside" id="hd4-XP-p1W"/>
+                    </connections>
+                </button>
+                <view clipsSubviews="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="vks-Jl-9lF">
+                    <rect key="frame" x="103.5" y="209.5" width="207" height="207"/>
+                    <subviews>
+                        <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" verticalCompressionResistancePriority="749" image="won_scratch_card" translatesAutoresizingMaskIntoConstraints="NO" id="tTl-ub-cC0">
+                            <rect key="frame" x="0.0" y="0.0" width="207" height="207"/>
+                            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        </imageView>
+                        <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" verticalCompressionResistancePriority="749" translatesAutoresizingMaskIntoConstraints="NO" id="OPL-4a-ioJ">
+                            <rect key="frame" x="81" y="15" width="45" height="45"/>
+                            <constraints>
+                                <constraint firstAttribute="width" secondItem="OPL-4a-ioJ" secondAttribute="height" multiplier="1:1" id="9Z6-wc-UHQ"/>
+                                <constraint firstAttribute="width" constant="45" id="L5n-PB-8Sz"/>
+                            </constraints>
+                        </imageView>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="" textAlignment="center" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="KaX-V4-vsl">
+                            <rect key="frame" x="0.0" y="192" width="207" height="0.0"/>
+                            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                            <nil key="textColor"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                        <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" verticalCompressionResistancePriority="749" image="scratch_card" translatesAutoresizingMaskIntoConstraints="NO" id="Gg6-TP-bFA" customClass="ScratchImageView" customModule="StashFin" customModuleProvider="target">
+                            <rect key="frame" x="0.0" y="0.0" width="207" height="207"/>
+                            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        </imageView>
+                    </subviews>
+                    <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    <constraints>
+                        <constraint firstItem="Gg6-TP-bFA" firstAttribute="centerY" secondItem="vks-Jl-9lF" secondAttribute="centerY" id="7OS-zM-58F"/>
+                        <constraint firstAttribute="bottom" secondItem="KaX-V4-vsl" secondAttribute="bottom" constant="15" id="7dX-Uh-Hv6"/>
+                        <constraint firstAttribute="trailing" secondItem="KaX-V4-vsl" secondAttribute="trailing" id="Jrm-m5-CPU"/>
+                        <constraint firstAttribute="bottom" secondItem="tTl-ub-cC0" secondAttribute="bottom" id="PMs-Nw-RLb"/>
+                        <constraint firstItem="KaX-V4-vsl" firstAttribute="leading" secondItem="vks-Jl-9lF" secondAttribute="leading" id="Skh-PE-hmp"/>
+                        <constraint firstItem="Gg6-TP-bFA" firstAttribute="centerX" secondItem="vks-Jl-9lF" secondAttribute="centerX" id="TME-S6-WwA"/>
+                        <constraint firstItem="OPL-4a-ioJ" firstAttribute="top" secondItem="vks-Jl-9lF" secondAttribute="top" constant="15" id="Ylh-qo-CJd"/>
+                        <constraint firstAttribute="width" secondItem="vks-Jl-9lF" secondAttribute="height" multiplier="1:1" id="aRO-mu-OPc"/>
+                        <constraint firstItem="OPL-4a-ioJ" firstAttribute="centerX" secondItem="vks-Jl-9lF" secondAttribute="centerX" id="aiU-h5-j80"/>
+                        <constraint firstItem="tTl-ub-cC0" firstAttribute="leading" secondItem="vks-Jl-9lF" secondAttribute="leading" id="j5e-sg-96y"/>
+                        <constraint firstItem="tTl-ub-cC0" firstAttribute="top" secondItem="vks-Jl-9lF" secondAttribute="top" id="kyL-9U-nPe"/>
+                        <constraint firstItem="Gg6-TP-bFA" firstAttribute="width" secondItem="tTl-ub-cC0" secondAttribute="width" id="lck-Qx-VTM"/>
+                        <constraint firstItem="Gg6-TP-bFA" firstAttribute="height" secondItem="tTl-ub-cC0" secondAttribute="height" id="sTa-Gc-4bG"/>
+                        <constraint firstAttribute="trailing" secondItem="tTl-ub-cC0" secondAttribute="trailing" id="wjY-Pw-p3a"/>
+                    </constraints>
+                </view>
+            </subviews>
+            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <constraints>
+                <constraint firstItem="vks-Jl-9lF" firstAttribute="width" secondItem="iN0-l3-epB" secondAttribute="width" multiplier="0.5" id="1Iy-d2-4Q1"/>
+                <constraint firstAttribute="trailing" secondItem="kS4-J0-2ck" secondAttribute="trailing" constant="10" id="3Kb-J4-kcB"/>
+                <constraint firstItem="vks-Jl-9lF" firstAttribute="centerX" secondItem="iN0-l3-epB" secondAttribute="centerX" id="Ylc-4f-R9Y"/>
+                <constraint firstItem="vks-Jl-9lF" firstAttribute="centerY" secondItem="iN0-l3-epB" secondAttribute="centerY" id="iLu-X1-gv6"/>
+                <constraint firstItem="kS4-J0-2ck" firstAttribute="top" secondItem="iN0-l3-epB" secondAttribute="top" constant="55" id="mSv-4n-1Es"/>
+            </constraints>
+            <freeformSimulatedSizeMetrics key="simulatedDestinationMetrics"/>
+            <connections>
+                <outlet property="cancelButton" destination="kS4-J0-2ck" id="huN-uk-GWs"/>
+                <outlet property="cardBGView" destination="vks-Jl-9lF" id="ToC-aN-Goy"/>
+                <outlet property="iconImageView" destination="OPL-4a-ioJ" id="1MV-j5-Luh"/>
+                <outlet property="scratchImgView" destination="Gg6-TP-bFA" id="5a4-Q8-5AG"/>
+                <outlet property="textLabel" destination="KaX-V4-vsl" id="cKQ-YS-Mgn"/>
+            </connections>
+            <point key="canvasLocation" x="131.8840579710145" y="20.089285714285712"/>
+        </view>
+    </objects>
+    <resources>
+        <image name="cross_white" width="24.666666030883789" height="24.666666030883789"/>
+        <image name="scratch_card" width="157" height="155"/>
+        <image name="won_scratch_card" width="157" height="155.33332824707031"/>
+    </resources>
+</document>

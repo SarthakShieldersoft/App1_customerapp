@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="16097.2" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="16087"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view contentMode="scaleToFill" id="Shf-0t-e8R" customClass="ForgotMPINView" customModule="StashFin" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="414" height="642"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="oIa-EY-19M">
+                    <rect key="frame" x="0.0" y="44" width="414" height="598"/>
+                    <connections>
+                        <action selector="hidePopup" destination="Shf-0t-e8R" eventType="touchUpInside" id="XfG-Ka-Gfv"/>
+                    </connections>
+                </button>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="WMD-ig-4IX">
+                    <rect key="frame" x="0.0" y="264" width="414" height="378"/>
+                    <subviews>
+                        <view clipsSubviews="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="EQH-4f-43s">
+                            <rect key="frame" x="0.0" y="0.0" width="414" height="328"/>
+                            <subviews>
+                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="yOV-PD-XEr">
+                                    <rect key="frame" x="20" y="15" width="374" height="0.0"/>
+                                    <fontDescription key="fontDescription" type="system" pointSize="19"/>
+                                    <nil key="textColor"/>
+                                    <nil key="highlightedColor"/>
+                                </label>
+                                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="bKK-wd-we1" customClass="MobileSendOTPView" customModule="StashFin" customModuleProvider="target">
+                                    <rect key="frame" x="20" y="35" width="374" height="90"/>
+                                    <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                    <constraints>
+                                        <constraint firstAttribute="height" constant="90" id="I3E-JP-mb1"/>
+                                    </constraints>
+                                </view>
+                                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="PvD-VU-NS2" customClass="CustomTextFieldView" customModule="StashFin" customModuleProvider="target">
+                                    <rect key="frame" x="20" y="133" width="374" height="90"/>
+                                    <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                    <constraints>
+                                        <constraint firstAttribute="height" constant="90" id="xgy-WL-kj0"/>
+                                    </constraints>
+                                </view>
+                                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="ppR-FO-WWQ" customClass="NextButtonView" customModule="StashFin" customModuleProvider="target">
+                                    <rect key="frame" x="0.0" y="243" width="414" height="45"/>
+                                    <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                    <constraints>
+                                        <constraint firstAttribute="height" constant="45" id="Pgn-tA-Hmz"/>
+                                    </constraints>
+                                </view>
+                            </subviews>
+                            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            <constraints>
+                                <constraint firstAttribute="bottom" secondItem="ppR-FO-WWQ" secondAttribute="bottom" constant="40" id="3Kd-Sn-11r"/>
+                                <constraint firstItem="PvD-VU-NS2" firstAttribute="leading" secondItem="bKK-wd-we1" secondAttribute="leading" id="4FR-2T-Tx9"/>
+                                <constraint firstItem="bKK-wd-we1" firstAttribute="leading" secondItem="EQH-4f-43s" secondAttribute="leading" constant="20" id="5tr-Rv-aNn"/>
+                                <constraint firstItem="ppR-FO-WWQ" firstAttribute="top" secondItem="PvD-VU-NS2" secondAttribute="bottom" constant="20" id="Ftp-Jq-buO"/>
+                                <constraint firstAttribute="trailing" secondItem="ppR-FO-WWQ" secondAttribute="trailing" id="GDe-Dx-7JZ"/>
+                                <constraint firstItem="yOV-PD-XEr" firstAttribute="top" secondItem="EQH-4f-43s" secondAttribute="top" constant="15" id="IFZ-1S-gcX"/>
+                                <constraint firstItem="yOV-PD-XEr" firstAttribute="leading" secondItem="EQH-4f-43s" secondAttribute="leading" constant="20" id="Oig-mx-VcA"/>
+                                <constraint firstItem="PvD-VU-NS2" firstAttribute="width" secondItem="bKK-wd-we1" secondAttribute="width" id="aNC-M9-Bjv"/>
+                                <constraint firstItem="bKK-wd-we1" firstAttribute="top" secondItem="yOV-PD-XEr" secondAttribute="bottom" constant="20" id="fYE-hA-9Pt"/>
+                                <constraint firstItem="PvD-VU-NS2" firstAttribute="top" secondItem="bKK-wd-we1" secondAttribute="bottom" constant="8" symbolic="YES" id="rwy-wg-9Hi"/>
+                                <constraint firstAttribute="trailing" secondItem="yOV-PD-XEr" secondAttribute="trailing" constant="20" id="vRq-0P-edh"/>
+                                <constraint firstItem="ppR-FO-WWQ" firstAttribute="leading" secondItem="EQH-4f-43s" secondAttribute="leading" id="wAn-MD-Qvv"/>
+                                <constraint firstAttribute="trailing" secondItem="bKK-wd-we1" secondAttribute="trailing" constant="20" id="wcZ-L0-EyR"/>
+                            </constraints>
+                        </view>
+                    </subviews>
+                    <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    <constraints>
+                        <constraint firstAttribute="bottom" secondItem="EQH-4f-43s" secondAttribute="bottom" constant="50" id="Ndv-Mr-Wc5"/>
+                        <constraint firstItem="EQH-4f-43s" firstAttribute="leading" secondItem="WMD-ig-4IX" secondAttribute="leading" id="V42-HE-IuX"/>
+                        <constraint firstItem="EQH-4f-43s" firstAttribute="top" secondItem="WMD-ig-4IX" secondAttribute="top" id="pVc-XK-llZ"/>
+                        <constraint firstAttribute="trailing" secondItem="EQH-4f-43s" secondAttribute="trailing" id="qZu-lW-Vh2"/>
+                    </constraints>
+                </view>
+            </subviews>
+            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <constraints>
+                <constraint firstItem="oIa-EY-19M" firstAttribute="top" secondItem="Bxj-Xr-6Ko" secondAttribute="top" id="1Ma-Of-ELV"/>
+                <constraint firstItem="Bxj-Xr-6Ko" firstAttribute="trailing" secondItem="WMD-ig-4IX" secondAttribute="trailing" id="WAs-KW-z7G"/>
+                <constraint firstItem="oIa-EY-19M" firstAttribute="trailing" secondItem="Bxj-Xr-6Ko" secondAttribute="trailing" id="dGB-lg-FBH"/>
+                <constraint firstItem="oIa-EY-19M" firstAttribute="leading" secondItem="Bxj-Xr-6Ko" secondAttribute="leading" id="dUF-J6-akR"/>
+                <constraint firstItem="Bxj-Xr-6Ko" firstAttribute="bottom" secondItem="oIa-EY-19M" secondAttribute="bottom" id="g2I-Nt-fRQ"/>
+                <constraint firstAttribute="bottom" secondItem="WMD-ig-4IX" secondAttribute="bottom" id="w5b-RA-fG7"/>
+                <constraint firstItem="WMD-ig-4IX" firstAttribute="leading" secondItem="Bxj-Xr-6Ko" secondAttribute="leading" id="xpp-sc-wqA"/>
+            </constraints>
+            <freeformSimulatedSizeMetrics key="simulatedDestinationMetrics"/>
+            <viewLayoutGuide key="safeArea" id="Bxj-Xr-6Ko"/>
+            <connections>
+                <outlet property="buttonView" destination="ppR-FO-WWQ" id="GQi-tv-feT"/>
+                <outlet property="mobileNumberView" destination="bKK-wd-we1" id="Eso-dV-BXW"/>
+                <outlet property="mobileNumberViewHeight" destination="I3E-JP-mb1" id="Pvz-gB-A69"/>
+                <outlet property="otpView" destination="PvD-VU-NS2" id="rXt-Jl-5lr"/>
+                <outlet property="otpViewHeight" destination="xgy-WL-kj0" id="Un3-dC-hh3"/>
+                <outlet property="popupView" destination="WMD-ig-4IX" id="frb-VF-5gO"/>
+                <outlet property="staticLavel1" destination="yOV-PD-XEr" id="1b1-xK-Jyz"/>
+            </connections>
+            <point key="canvasLocation" x="27.536231884057973" y="16.741071428571427"/>
+        </view>
+    </objects>
+</document>

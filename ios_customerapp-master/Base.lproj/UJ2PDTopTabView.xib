@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="17506" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="17505"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="UJ2PDTopTabView" customModule="StashFin" customModuleProvider="target">
+            <connections>
+                <outlet property="button2" destination="A2f-Jh-pBi" id="XXe-H3-03T"/>
+                <outlet property="button3" destination="kEl-eV-rfV" id="GV8-DR-3Ab"/>
+                <outlet property="button4" destination="liI-28-bpN" id="dDO-9K-Vrl"/>
+                <outlet property="containerView" destination="Kcm-N1-FUq" id="FOR-Jo-ujE"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view contentMode="scaleToFill" id="Kcm-N1-FUq">
+            <rect key="frame" x="0.0" y="0.0" width="469" height="90"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <scrollView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" showsHorizontalScrollIndicator="NO" showsVerticalScrollIndicator="NO" translatesAutoresizingMaskIntoConstraints="NO" id="7ux-fg-zMy">
+                    <rect key="frame" x="0.0" y="0.0" width="469" height="90"/>
+                    <subviews>
+                        <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="WGM-fD-A7d">
+                            <rect key="frame" x="0.0" y="0.0" width="469" height="90"/>
+                            <subviews>
+                                <stackView opaque="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="oCl-5f-4Qe">
+                                    <rect key="frame" x="0.0" y="0.0" width="469" height="90"/>
+                                    <subviews>
+                                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="A2f-Jh-pBi">
+                                            <rect key="frame" x="0.0" y="0.0" width="156.5" height="90"/>
+                                            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                            <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                            <state key="normal" title="Professional"/>
+                                        </button>
+                                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="kEl-eV-rfV">
+                                            <rect key="frame" x="156.5" y="0.0" width="156" height="90"/>
+                                            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                            <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                            <state key="normal" title="Banking"/>
+                                        </button>
+                                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="liI-28-bpN">
+                                            <rect key="frame" x="312.5" y="0.0" width="156.5" height="90"/>
+                                            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                            <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                            <state key="normal" title="Document"/>
+                                        </button>
+                                    </subviews>
+                                    <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                    <constraints>
+                                        <constraint firstItem="kEl-eV-rfV" firstAttribute="width" secondItem="A2f-Jh-pBi" secondAttribute="width" id="cm9-Id-Gu2"/>
+                                        <constraint firstItem="liI-28-bpN" firstAttribute="width" secondItem="kEl-eV-rfV" secondAttribute="width" id="hVh-zN-H6b"/>
+                                    </constraints>
+                                </stackView>
+                            </subviews>
+                            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            <constraints>
+                                <constraint firstAttribute="bottom" secondItem="oCl-5f-4Qe" secondAttribute="bottom" id="81g-k8-qS2"/>
+                                <constraint firstAttribute="trailing" secondItem="oCl-5f-4Qe" secondAttribute="trailing" id="Cb8-j8-wIt"/>
+                                <constraint firstItem="oCl-5f-4Qe" firstAttribute="top" secondItem="WGM-fD-A7d" secondAttribute="top" id="XYy-LZ-1Rd"/>
+                                <constraint firstItem="oCl-5f-4Qe" firstAttribute="leading" secondItem="WGM-fD-A7d" secondAttribute="leading" id="zJS-Jj-ye5"/>
+                            </constraints>
+                        </view>
+                    </subviews>
+                    <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    <constraints>
+                        <constraint firstItem="RmK-uf-1Jl" firstAttribute="height" secondItem="WGM-fD-A7d" secondAttribute="height" id="5xK-6k-wPm"/>
+                        <constraint firstItem="RmK-uf-1Jl" firstAttribute="width" secondItem="WGM-fD-A7d" secondAttribute="width" id="6f2-TT-GEq"/>
+                        <constraint firstItem="WGM-fD-A7d" firstAttribute="centerX" secondItem="RmK-uf-1Jl" secondAttribute="centerX" id="Mgz-tZ-A36"/>
+                        <constraint firstItem="WGM-fD-A7d" firstAttribute="centerY" secondItem="RmK-uf-1Jl" secondAttribute="centerY" id="ihh-2D-6Qr"/>
+                        <constraint firstItem="lAr-gI-Vbt" firstAttribute="bottom" secondItem="WGM-fD-A7d" secondAttribute="bottom" id="uD9-ew-Pp1"/>
+                    </constraints>
+                    <viewLayoutGuide key="contentLayoutGuide" id="RmK-uf-1Jl"/>
+                    <viewLayoutGuide key="frameLayoutGuide" id="lAr-gI-Vbt"/>
+                </scrollView>
+            </subviews>
+            <constraints>
+                <constraint firstItem="7ux-fg-zMy" firstAttribute="width" secondItem="Kcm-N1-FUq" secondAttribute="width" id="2Ns-yk-w8Q"/>
+                <constraint firstItem="7ux-fg-zMy" firstAttribute="bottom" secondItem="Kcm-N1-FUq" secondAttribute="bottom" id="Nka-kU-xIU"/>
+                <constraint firstItem="7ux-fg-zMy" firstAttribute="top" secondItem="Kcm-N1-FUq" secondAttribute="top" id="VvW-JG-h0c"/>
+                <constraint firstItem="A2f-Jh-pBi" firstAttribute="width" secondItem="Kcm-N1-FUq" secondAttribute="width" multiplier="0.333333" id="eV0-pM-CSf"/>
+                <constraint firstItem="7ux-fg-zMy" firstAttribute="trailing" secondItem="Kcm-N1-FUq" secondAttribute="trailing" id="nFg-fs-alo"/>
+                <constraint firstItem="7ux-fg-zMy" firstAttribute="leading" secondItem="Kcm-N1-FUq" secondAttribute="leading" id="xsf-xi-OX6"/>
+            </constraints>
+            <freeformSimulatedSizeMetrics key="simulatedDestinationMetrics"/>
+            <point key="canvasLocation" x="722.46376811594212" y="-387.05357142857139"/>
+        </view>
+    </objects>
+</document>

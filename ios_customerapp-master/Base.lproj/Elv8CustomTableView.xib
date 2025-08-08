@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="21225" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_0" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="21207"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="Elv8CustomTableView" customModule="StashFin" customModuleProvider="target">
+            <connections>
+                <outlet property="containerVw" destination="ScF-NA-K8f" id="AU6-iG-x1F"/>
+                <outlet property="tableView" destination="RgB-MW-X3N" id="ZP2-gS-OJz"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view contentMode="scaleToFill" id="ScF-NA-K8f">
+            <rect key="frame" x="0.0" y="0.0" width="390" height="666"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <subviews>
+                <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" style="plain" separatorStyle="none" allowsSelection="NO" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="-1" estimatedSectionHeaderHeight="-1" sectionFooterHeight="-1" estimatedSectionFooterHeight="-1" translatesAutoresizingMaskIntoConstraints="NO" id="RgB-MW-X3N">
+                    <rect key="frame" x="0.0" y="47" width="390" height="619"/>
+                    <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    <connections>
+                        <outlet property="dataSource" destination="-1" id="aTJ-3F-2DB"/>
+                        <outlet property="delegate" destination="-1" id="GqQ-lh-2lO"/>
+                    </connections>
+                </tableView>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="NQ9-n9-PTL"/>
+            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <constraints>
+                <constraint firstItem="RgB-MW-X3N" firstAttribute="leading" secondItem="NQ9-n9-PTL" secondAttribute="leading" id="BLZ-iu-WUf"/>
+                <constraint firstItem="RgB-MW-X3N" firstAttribute="top" secondItem="NQ9-n9-PTL" secondAttribute="top" id="Mld-VO-0bh"/>
+                <constraint firstItem="NQ9-n9-PTL" firstAttribute="bottom" secondItem="RgB-MW-X3N" secondAttribute="bottom" id="N1l-KH-aMs"/>
+                <constraint firstItem="NQ9-n9-PTL" firstAttribute="trailing" secondItem="RgB-MW-X3N" secondAttribute="trailing" id="VHT-ru-HPe"/>
+            </constraints>
+            <freeformSimulatedSizeMetrics key="simulatedDestinationMetrics"/>
+            <point key="canvasLocation" x="0.0" y="83.175355450236964"/>
+        </view>
+    </objects>
+</document>

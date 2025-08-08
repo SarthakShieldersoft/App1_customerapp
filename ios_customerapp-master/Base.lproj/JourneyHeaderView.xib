@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="17506" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="17505"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="JourneyHeaderView" customModule="StashFin" customModuleProvider="target">
+            <connections>
+                <outlet property="backButton" destination="xnX-bP-kxw" id="cpv-ar-57t"/>
+                <outlet property="bgView" destination="JXS-c6-4Rd" id="Xtt-00-TyJ"/>
+                <outlet property="containerView" destination="iN0-l3-epB" id="TgZ-tx-1oz"/>
+                <outlet property="referButton" destination="fZq-XW-6qD" id="bQH-MF-Mni"/>
+                <outlet property="rightMenuButton" destination="JKr-Du-d16" id="HW1-3G-eDI"/>
+                <outlet property="titleLabel" destination="Dca-2w-lyt" id="j4I-Kz-Qht"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view contentMode="scaleToFill" id="iN0-l3-epB">
+            <rect key="frame" x="0.0" y="0.0" width="414" height="55"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="JXS-c6-4Rd">
+                    <rect key="frame" x="0.0" y="0.0" width="414" height="55"/>
+                    <subviews>
+                        <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" translatesAutoresizingMaskIntoConstraints="NO" id="ljd-mZ-iLz">
+                            <rect key="frame" x="5" y="0.0" width="50" height="55"/>
+                            <subviews>
+                                <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="xnX-bP-kxw">
+                                    <rect key="frame" x="0.0" y="0.0" width="50" height="55"/>
+                                    <constraints>
+                                        <constraint firstAttribute="width" constant="50" id="gUj-qE-uHa"/>
+                                    </constraints>
+                                    <state key="normal" image="back_arrow">
+                                        <color key="titleColor" white="0.33333333329999998" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                    </state>
+                                    <connections>
+                                        <action selector="backButtonAction:" destination="-1" eventType="touchUpInside" id="Djz-ou-45j"/>
+                                    </connections>
+                                </button>
+                            </subviews>
+                        </stackView>
+                        <label hidden="YES" opaque="NO" userInteractionEnabled="NO" contentMode="left" text="" textAlignment="natural" lineBreakMode="wordWrap" numberOfLines="2" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Dca-2w-lyt">
+                            <rect key="frame" x="60" y="0.0" width="0.0" height="55"/>
+                            <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                            <color key="textColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                        <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" spacing="5" translatesAutoresizingMaskIntoConstraints="NO" id="s7e-KQ-8nu">
+                            <rect key="frame" x="319" y="0.0" width="85" height="55"/>
+                            <subviews>
+                                <button autoresizesSubviews="NO" opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="fZq-XW-6qD">
+                                    <rect key="frame" x="0.0" y="0.0" width="40" height="55"/>
+                                    <state key="normal" image="gift_menu">
+                                        <color key="titleColor" white="0.33333333329999998" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                    </state>
+                                    <connections>
+                                        <action selector="referButtonAction:" destination="-1" eventType="touchUpInside" id="oXY-MY-cRX"/>
+                                    </connections>
+                                </button>
+                                <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="JKr-Du-d16">
+                                    <rect key="frame" x="45" y="0.0" width="40" height="55"/>
+                                    <state key="normal" image="three_dots_white">
+                                        <color key="titleColor" white="0.33333333329999998" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                    </state>
+                                    <connections>
+                                        <action selector="rightMenuButtonAction:" destination="-1" eventType="touchUpInside" id="sfk-kH-VQ8"/>
+                                    </connections>
+                                </button>
+                            </subviews>
+                        </stackView>
+                    </subviews>
+                    <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    <constraints>
+                        <constraint firstItem="ljd-mZ-iLz" firstAttribute="leading" secondItem="JXS-c6-4Rd" secondAttribute="leading" constant="5" id="7Bz-Ue-eIm"/>
+                        <constraint firstItem="ljd-mZ-iLz" firstAttribute="top" secondItem="JXS-c6-4Rd" secondAttribute="top" id="8Qo-Zp-ka6"/>
+                        <constraint firstItem="s7e-KQ-8nu" firstAttribute="leading" relation="greaterThanOrEqual" secondItem="Dca-2w-lyt" secondAttribute="trailing" constant="10" id="e8o-7c-fe7"/>
+                        <constraint firstItem="s7e-KQ-8nu" firstAttribute="top" secondItem="JXS-c6-4Rd" secondAttribute="top" id="gIE-SS-G1I"/>
+                        <constraint firstAttribute="bottom" secondItem="ljd-mZ-iLz" secondAttribute="bottom" id="oFU-m2-Uuc"/>
+                        <constraint firstAttribute="bottom" secondItem="s7e-KQ-8nu" secondAttribute="bottom" id="swi-oE-HSb"/>
+                        <constraint firstAttribute="bottom" secondItem="Dca-2w-lyt" secondAttribute="bottom" id="v8J-Uc-iRT"/>
+                        <constraint firstAttribute="trailing" secondItem="s7e-KQ-8nu" secondAttribute="trailing" constant="10" id="vf6-Zo-LF4"/>
+                        <constraint firstItem="Dca-2w-lyt" firstAttribute="top" secondItem="JXS-c6-4Rd" secondAttribute="top" id="xrG-gl-moc"/>
+                        <constraint firstItem="Dca-2w-lyt" firstAttribute="leading" secondItem="ljd-mZ-iLz" secondAttribute="trailing" constant="5" id="z6e-wv-kN4"/>
+                    </constraints>
+                </view>
+            </subviews>
+            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <constraints>
+                <constraint firstAttribute="bottom" secondItem="JXS-c6-4Rd" secondAttribute="bottom" id="A76-Hn-Sa1"/>
+                <constraint firstAttribute="trailing" secondItem="JXS-c6-4Rd" secondAttribute="trailing" id="UGD-6W-5Zw"/>
+                <constraint firstItem="JXS-c6-4Rd" firstAttribute="top" secondItem="iN0-l3-epB" secondAttribute="top" id="XWO-AW-Obr"/>
+                <constraint firstItem="JXS-c6-4Rd" firstAttribute="leading" secondItem="iN0-l3-epB" secondAttribute="leading" id="lFS-YB-IWS"/>
+            </constraints>
+            <freeformSimulatedSizeMetrics key="simulatedDestinationMetrics"/>
+            <point key="canvasLocation" x="-191.30434782608697" y="-23.102678571428569"/>
+        </view>
+    </objects>
+    <resources>
+        <image name="back_arrow" width="21" height="16.5"/>
+        <image name="gift_menu" width="23.333333969116211" height="20.666666030883789"/>
+        <image name="three_dots_white" width="40" height="40"/>
+    </resources>
+</document>

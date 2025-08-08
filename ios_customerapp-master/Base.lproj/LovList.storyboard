@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="15705" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="15706"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--ListVC-->
+        <scene sceneID="fvK-z5-Qjh">
+            <objects>
+                <viewController storyboardIdentifier="LOVListVC" id="HE6-QH-x7M" customClass="LOVListVC" customModule="StashFin" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="dZN-l2-VJc">
+                        <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <searchBar contentMode="redraw" placeholder="Search" translucent="NO" translatesAutoresizingMaskIntoConstraints="NO" id="sNU-H0-4gu">
+                                <rect key="frame" x="0.0" y="104" width="375" height="56"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="56" id="nrI-17-Byk"/>
+                                </constraints>
+                                <color key="barTintColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <offsetWrapper key="searchTextPositionAdjustment" horizontal="8" vertical="0.0"/>
+                                <textInputTraits key="textInputTraits"/>
+                                <connections>
+                                    <outlet property="delegate" destination="HE6-QH-x7M" id="4Pb-P6-qdb"/>
+                                </connections>
+                            </searchBar>
+                            <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" showsHorizontalScrollIndicator="NO" showsVerticalScrollIndicator="NO" dataMode="prototypes" style="plain" rowHeight="55" estimatedRowHeight="55" sectionHeaderHeight="28" sectionFooterHeight="28" translatesAutoresizingMaskIntoConstraints="NO" id="uEr-Ob-3Kh">
+                                <rect key="frame" x="0.0" y="160" width="375" height="507"/>
+                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <inset key="separatorInset" minX="0.0" minY="0.0" maxX="0.0" maxY="0.0"/>
+                                <prototypes>
+                                    <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" preservesSuperviewLayoutMargins="YES" selectionStyle="default" indentationWidth="10" reuseIdentifier="LOVOptionCell" id="FqA-45-9S1" customClass="LOVOptionCell" customModule="StashFin" customModuleProvider="target">
+                                        <rect key="frame" x="0.0" y="28" width="375" height="55"/>
+                                        <autoresizingMask key="autoresizingMask"/>
+                                        <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" preservesSuperviewLayoutMargins="YES" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="FqA-45-9S1" id="t0W-Tt-xGg">
+                                            <rect key="frame" x="0.0" y="0.0" width="375" height="55"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                            <subviews>
+                                                <label opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="left" text="Title" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="OtW-dk-0B4">
+                                                    <rect key="frame" x="15" y="0.0" width="300" height="55"/>
+                                                    <fontDescription key="fontDescription" type="system" pointSize="20"/>
+                                                    <color key="textColor" red="0.0" green="0.0" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                    <nil key="highlightedColor"/>
+                                                </label>
+                                                <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="IGK-aF-LsM">
+                                                    <rect key="frame" x="320" y="7.5" width="40" height="40"/>
+                                                    <constraints>
+                                                        <constraint firstAttribute="width" constant="40" id="Ifn-2y-qXb"/>
+                                                        <constraint firstAttribute="width" secondItem="IGK-aF-LsM" secondAttribute="height" multiplier="1:1" id="fVb-HQ-4Ve"/>
+                                                    </constraints>
+                                                    <connections>
+                                                        <action selector="checkButtonAction:" destination="FqA-45-9S1" eventType="touchUpInside" id="MjT-Zu-WVJ"/>
+                                                    </connections>
+                                                </button>
+                                            </subviews>
+                                            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                            <constraints>
+                                                <constraint firstItem="OtW-dk-0B4" firstAttribute="top" secondItem="t0W-Tt-xGg" secondAttribute="top" id="A6l-Cb-1cq"/>
+                                                <constraint firstItem="OtW-dk-0B4" firstAttribute="leading" secondItem="t0W-Tt-xGg" secondAttribute="leading" constant="15" id="RnM-Td-mg6"/>
+                                                <constraint firstItem="IGK-aF-LsM" firstAttribute="centerY" secondItem="t0W-Tt-xGg" secondAttribute="centerY" id="azf-ls-6lL"/>
+                                                <constraint firstAttribute="bottom" secondItem="OtW-dk-0B4" secondAttribute="bottom" id="dFO-7q-FgJ"/>
+                                                <constraint firstAttribute="trailing" secondItem="IGK-aF-LsM" secondAttribute="trailing" constant="15" id="ovG-vS-dYl"/>
+                                                <constraint firstItem="IGK-aF-LsM" firstAttribute="leading" secondItem="OtW-dk-0B4" secondAttribute="trailing" constant="5" id="qcu-sS-Hap"/>
+                                            </constraints>
+                                        </tableViewCellContentView>
+                                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <connections>
+                                            <outlet property="checkButton" destination="IGK-aF-LsM" id="F2a-Rr-RkK"/>
+                                            <outlet property="titleLabel" destination="OtW-dk-0B4" id="aNd-J3-lHc"/>
+                                        </connections>
+                                    </tableViewCell>
+                                </prototypes>
+                                <connections>
+                                    <outlet property="dataSource" destination="HE6-QH-x7M" id="kC3-3g-8b4"/>
+                                    <outlet property="delegate" destination="HE6-QH-x7M" id="9nE-p7-zlp"/>
+                                </connections>
+                            </tableView>
+                        </subviews>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstItem="lLs-my-8PZ" firstAttribute="trailing" secondItem="uEr-Ob-3Kh" secondAttribute="trailing" id="ALs-fF-abh"/>
+                            <constraint firstItem="sNU-H0-4gu" firstAttribute="trailing" secondItem="lLs-my-8PZ" secondAttribute="trailing" id="FoX-fs-kHp"/>
+                            <constraint firstItem="sNU-H0-4gu" firstAttribute="leading" secondItem="lLs-my-8PZ" secondAttribute="leading" id="PsL-P3-maD"/>
+                            <constraint firstItem="sNU-H0-4gu" firstAttribute="top" secondItem="lLs-my-8PZ" secondAttribute="top" constant="60" id="Utn-Zt-kxB"/>
+                            <constraint firstItem="uEr-Ob-3Kh" firstAttribute="bottom" secondItem="lLs-my-8PZ" secondAttribute="bottom" id="YbB-l9-vQs"/>
+                            <constraint firstItem="uEr-Ob-3Kh" firstAttribute="leading" secondItem="lLs-my-8PZ" secondAttribute="leading" id="d2a-IQ-4BA"/>
+                            <constraint firstItem="uEr-Ob-3Kh" firstAttribute="top" secondItem="sNU-H0-4gu" secondAttribute="bottom" id="kjP-Zp-ewJ"/>
+                        </constraints>
+                        <viewLayoutGuide key="safeArea" id="lLs-my-8PZ"/>
+                    </view>
+                    <size key="freeformSize" width="375" height="667"/>
+                    <connections>
+                        <outlet property="searchBar" destination="sNU-H0-4gu" id="uBN-Vx-Bzr"/>
+                        <outlet property="searchBarHeight" destination="nrI-17-Byk" id="nmG-aR-s2d"/>
+                        <outlet property="tableView" destination="uEr-Ob-3Kh" id="vhS-cS-gWK"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="qUd-vu-5nB" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="3493.4782608695655" y="-82.700892857142847"/>
+        </scene>
+    </scenes>
+</document>

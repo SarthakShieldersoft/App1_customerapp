@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="15705" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="15706"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="SendOTPVoiceButtonView" customModule="StashFin" customModuleProvider="target">
+            <connections>
+                <outlet property="containerView" destination="iN0-l3-epB" id="5Ch-hV-ImZ"/>
+                <outlet property="otpButton" destination="Fjc-aE-i4z" id="Hef-7d-bJm"/>
+                <outlet property="voiceOtpButton" destination="UFI-Dv-B2o" id="b6o-Rx-YNG"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view contentMode="scaleToFill" id="iN0-l3-epB">
+            <rect key="frame" x="0.0" y="0.0" width="328" height="98"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="right" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Fjc-aE-i4z">
+                    <rect key="frame" x="298" y="0.0" width="30" height="98"/>
+                    <connections>
+                        <action selector="otpButtonAction:" destination="-1" eventType="touchUpInside" id="Ma9-BU-lAQ"/>
+                    </connections>
+                </button>
+                <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="UFI-Dv-B2o">
+                    <rect key="frame" x="0.0" y="0.0" width="30" height="98"/>
+                    <connections>
+                        <action selector="voiceOtpButtonAction:" destination="-1" eventType="touchUpInside" id="Tqe-h0-X9R"/>
+                    </connections>
+                </button>
+            </subviews>
+            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <constraints>
+                <constraint firstItem="Fjc-aE-i4z" firstAttribute="top" secondItem="iN0-l3-epB" secondAttribute="top" id="Cbp-7x-HDL"/>
+                <constraint firstItem="UFI-Dv-B2o" firstAttribute="top" secondItem="iN0-l3-epB" secondAttribute="top" id="Qae-aK-JpW"/>
+                <constraint firstAttribute="bottom" secondItem="UFI-Dv-B2o" secondAttribute="bottom" id="l8a-iM-dtZ"/>
+                <constraint firstItem="UFI-Dv-B2o" firstAttribute="leading" secondItem="iN0-l3-epB" secondAttribute="leading" id="mfb-co-YDt"/>
+                <constraint firstAttribute="trailing" secondItem="Fjc-aE-i4z" secondAttribute="trailing" id="n0u-ed-Bpy"/>
+                <constraint firstAttribute="bottom" secondItem="Fjc-aE-i4z" secondAttribute="bottom" id="sdz-GO-FVc"/>
+            </constraints>
+            <freeformSimulatedSizeMetrics key="simulatedDestinationMetrics"/>
+            <point key="canvasLocation" x="69.565217391304358" y="112.5"/>
+        </view>
+    </objects>
+</document>

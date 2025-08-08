@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="20037" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="20020"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="CustomTextFieldView" customModule="StashFin" customModuleProvider="target">
+            <connections>
+                <outlet property="currencyLabel" destination="Jto-SS-3mX" id="6dH-NI-M30"/>
+                <outlet property="customContainerVw" destination="iN0-l3-epB" id="Qg0-kX-Iet"/>
+                <outlet property="leftIconHeight" destination="Jvj-y4-76F" id="BnB-M4-EaX"/>
+                <outlet property="leftimageView" destination="7fG-YA-gMI" id="hCm-7T-1qu"/>
+                <outlet property="rightIconButton" destination="fEa-4n-cs6" id="cVy-6Z-Sci"/>
+                <outlet property="rightIconWidth" destination="COm-ZE-jLs" id="gUf-Lx-mxy"/>
+                <outlet property="textField" destination="oDS-1x-usA" id="ufU-fw-Cgu"/>
+                <outlet property="textFieldTopMargin" destination="4yu-Yd-GsG" id="zXK-QB-CKj"/>
+                <outlet property="textFieldView" destination="a9b-MF-9VU" id="sIr-er-Pzf"/>
+                <outlet property="titleLabel" destination="lNJ-C7-tNz" id="wCb-Ul-sIn"/>
+                <outlet property="unitLabel" destination="Y8q-U5-kr6" id="3uy-G2-pO9"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view contentMode="scaleToFill" id="iN0-l3-epB">
+            <rect key="frame" x="0.0" y="0.0" width="414" height="80"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="l00-pb-I3R">
+                    <rect key="frame" x="0.0" y="20" width="414" height="0.0"/>
+                    <subviews>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="" textAlignment="natural" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="lNJ-C7-tNz" customClass="EdgeInsetLabel" customModule="StashFin" customModuleProvider="target">
+                            <rect key="frame" x="0.0" y="0.0" width="414" height="0.0"/>
+                            <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                            <color key="textColor" white="0.33333333329999998" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            <nil key="highlightedColor"/>
+                            <userDefinedRuntimeAttributes>
+                                <userDefinedRuntimeAttribute type="number" keyPath="bottomTextInset">
+                                    <real key="value" value="5"/>
+                                </userDefinedRuntimeAttribute>
+                            </userDefinedRuntimeAttributes>
+                        </label>
+                    </subviews>
+                </stackView>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="a9b-MF-9VU">
+                    <rect key="frame" x="0.0" y="20" width="414" height="60"/>
+                    <subviews>
+                        <textField clipsSubviews="YES" tag="100" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" minimumFontSize="17" clearButtonMode="whileEditing" translatesAutoresizingMaskIntoConstraints="NO" id="oDS-1x-usA" customClass="FloatLabelTextField" customModule="StashFin" customModuleProvider="target">
+                            <rect key="frame" x="45" y="0.0" width="327" height="60"/>
+                            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            <color key="tintColor" red="0.0" green="0.47843137250000001" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                            <color key="textColor" white="0.33333333329999998" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            <fontDescription key="fontDescription" type="system" pointSize="21"/>
+                            <textInputTraits key="textInputTraits"/>
+                            <connections>
+                                <outlet property="delegate" destination="-1" id="NX3-4o-MfA"/>
+                            </connections>
+                        </textField>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="" textAlignment="natural" lineBreakMode="characterWrap" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Jto-SS-3mX" customClass="EdgeInsetLabel" customModule="StashFin" customModuleProvider="target">
+                            <rect key="frame" x="40" y="0.0" width="0.0" height="60"/>
+                            <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                            <color key="textColor" white="0.33333333329999998" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            <nil key="highlightedColor"/>
+                            <userDefinedRuntimeAttributes>
+                                <userDefinedRuntimeAttribute type="number" keyPath="leftTextInset">
+                                    <real key="value" value="5"/>
+                                </userDefinedRuntimeAttribute>
+                                <userDefinedRuntimeAttribute type="number" keyPath="topTextInset">
+                                    <real key="value" value="0.0"/>
+                                </userDefinedRuntimeAttribute>
+                            </userDefinedRuntimeAttributes>
+                        </label>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Y8q-U5-kr6" customClass="EdgeInsetLabel" customModule="StashFin" customModuleProvider="target">
+                            <rect key="frame" x="374" y="0.0" width="0.0" height="60"/>
+                            <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                            <color key="textColor" white="0.33333333333333331" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            <nil key="highlightedColor"/>
+                            <userDefinedRuntimeAttributes>
+                                <userDefinedRuntimeAttribute type="number" keyPath="bottomTextInset">
+                                    <real key="value" value="0.0"/>
+                                </userDefinedRuntimeAttribute>
+                                <userDefinedRuntimeAttribute type="number" keyPath="rightTextInset">
+                                    <real key="value" value="5"/>
+                                </userDefinedRuntimeAttribute>
+                            </userDefinedRuntimeAttributes>
+                        </label>
+                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="fEa-4n-cs6">
+                            <rect key="frame" x="374" y="15" width="30" height="30"/>
+                            <constraints>
+                                <constraint firstAttribute="width" constant="30" id="COm-ZE-jLs"/>
+                                <constraint firstAttribute="width" secondItem="fEa-4n-cs6" secondAttribute="height" multiplier="1:1" id="xLH-Vq-7qd"/>
+                            </constraints>
+                            <state key="normal" image="occupied_since"/>
+                            <connections>
+                                <action selector="rightIconButtonAction:" destination="-1" eventType="touchUpInside" id="EpZ-RB-0nm"/>
+                            </connections>
+                        </button>
+                        <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="7fG-YA-gMI">
+                            <rect key="frame" x="10" y="15" width="30" height="30"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="30" id="Jvj-y4-76F"/>
+                                <constraint firstAttribute="width" secondItem="7fG-YA-gMI" secondAttribute="height" multiplier="1:1" id="Xqd-fV-B1b"/>
+                            </constraints>
+                        </imageView>
+                    </subviews>
+                    <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    <constraints>
+                        <constraint firstItem="Jto-SS-3mX" firstAttribute="centerY" secondItem="oDS-1x-usA" secondAttribute="centerY" id="1XT-Hc-1xk"/>
+                        <constraint firstItem="oDS-1x-usA" firstAttribute="top" secondItem="a9b-MF-9VU" secondAttribute="top" id="96h-Nc-EYW"/>
+                        <constraint firstItem="Y8q-U5-kr6" firstAttribute="centerY" secondItem="oDS-1x-usA" secondAttribute="centerY" id="HVx-81-jxG"/>
+                        <constraint firstItem="oDS-1x-usA" firstAttribute="leading" secondItem="Jto-SS-3mX" secondAttribute="trailing" constant="5" id="L0N-ho-2pI"/>
+                        <constraint firstItem="7fG-YA-gMI" firstAttribute="leading" secondItem="a9b-MF-9VU" secondAttribute="leading" constant="10" id="Nvh-RC-3f3"/>
+                        <constraint firstAttribute="trailing" secondItem="fEa-4n-cs6" secondAttribute="trailing" constant="10" id="UPQ-cb-1Ob"/>
+                        <constraint firstItem="fEa-4n-cs6" firstAttribute="centerY" secondItem="oDS-1x-usA" secondAttribute="centerY" id="chL-Wx-u2i"/>
+                        <constraint firstItem="Jto-SS-3mX" firstAttribute="leading" secondItem="7fG-YA-gMI" secondAttribute="trailing" id="cuW-Od-f36"/>
+                        <constraint firstItem="7fG-YA-gMI" firstAttribute="centerY" secondItem="oDS-1x-usA" secondAttribute="centerY" id="iSH-K9-ctt"/>
+                        <constraint firstAttribute="height" constant="60" id="m5n-77-mqh"/>
+                        <constraint firstAttribute="bottom" secondItem="oDS-1x-usA" secondAttribute="bottom" id="mxD-WL-cN1"/>
+                        <constraint firstAttribute="bottom" secondItem="Jto-SS-3mX" secondAttribute="bottom" id="oFv-f3-wWS"/>
+                        <constraint firstAttribute="bottom" secondItem="Y8q-U5-kr6" secondAttribute="bottom" id="oof-KQ-CNH"/>
+                        <constraint firstItem="Y8q-U5-kr6" firstAttribute="leading" secondItem="oDS-1x-usA" secondAttribute="trailing" constant="2" id="w7O-2m-oaS"/>
+                        <constraint firstItem="fEa-4n-cs6" firstAttribute="leading" secondItem="Y8q-U5-kr6" secondAttribute="trailing" id="xtt-cC-AU4"/>
+                    </constraints>
+                </view>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="vUN-kp-3ea"/>
+            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <constraints>
+                <constraint firstItem="l00-pb-I3R" firstAttribute="top" secondItem="iN0-l3-epB" secondAttribute="top" constant="20" id="4yu-Yd-GsG"/>
+                <constraint firstItem="a9b-MF-9VU" firstAttribute="bottom" secondItem="vUN-kp-3ea" secondAttribute="bottom" id="BQG-ze-1Ci"/>
+                <constraint firstItem="a9b-MF-9VU" firstAttribute="leading" secondItem="vUN-kp-3ea" secondAttribute="leading" id="bsf-4J-kZq"/>
+                <constraint firstItem="a9b-MF-9VU" firstAttribute="trailing" secondItem="vUN-kp-3ea" secondAttribute="trailing" id="dR4-P9-QJy"/>
+                <constraint firstItem="l00-pb-I3R" firstAttribute="leading" secondItem="iN0-l3-epB" secondAttribute="leading" id="g7b-FX-oNm"/>
+                <constraint firstItem="a9b-MF-9VU" firstAttribute="top" secondItem="l00-pb-I3R" secondAttribute="bottom" id="gsY-NT-uNl"/>
+                <constraint firstAttribute="trailing" secondItem="l00-pb-I3R" secondAttribute="trailing" id="oP7-Bm-nuC"/>
+            </constraints>
+            <freeformSimulatedSizeMetrics key="simulatedDestinationMetrics"/>
+            <point key="canvasLocation" x="137.68115942028987" y="135.9375"/>
+        </view>
+    </objects>
+    <designables>
+        <designable name="Jto-SS-3mX"/>
+        <designable name="Y8q-U5-kr6"/>
+        <designable name="oDS-1x-usA">
+            <size key="intrinsicContentSize" width="5" height="27"/>
+        </designable>
+    </designables>
+    <resources>
+        <image name="occupied_since" width="24" height="24"/>
+    </resources>
+</document>

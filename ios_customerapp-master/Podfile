@@ -1,0 +1,66 @@
+# Uncomment this line to define a global platform for your project
+# archieve issue resolved on XCode 14.3 -> https://stackoverflow.com/questions/75921899/run-custom-shell-script-cp-embed-pods-frameworks
+
+use_frameworks!
+use_modular_headers!
+platform :ios, "11.0"
+
+inhibit_all_warnings!
+
+flutter_application_path = '../stashfin_flutter'
+load File.join(flutter_application_path, '.ios', 'Flutter', 'podhelper.rb')
+
+
+def common_pods
+  pod 'Firebase/Messaging'
+  pod 'Firebase/Crashlytics'
+  pod 'Firebase/Analytics'
+  pod 'lottie-ios', '~> 3.5.0'
+  pod 'Firebase/RemoteConfig'
+end
+
+def common_pods_target
+  pod 'SwiftFortuneWheel'
+  pod 'MRProgress', '~> 0.8.0'
+  pod 'GooglePlaces'
+  pod 'GoogleMaps'
+  pod 'GoogleSignIn', '~> 5.0.2'
+  pod 'Firebase/DynamicLinks'
+  pod 'GoogleMLKit/FaceDetection'
+  pod "MBCircularProgressBar"
+end
+
+target "Stashfin" do
+  common_pods_target
+  common_pods
+  install_all_flutter_pods(flutter_application_path)
+  
+end
+
+target 'NSExtension' do
+  common_pods
+end
+
+target "StashfinTests" do
+  common_pods_target
+  common_pods
+end
+
+target "Sentinel" do
+  common_pods_target
+  common_pods
+  install_all_flutter_pods(flutter_application_path)
+  
+end
+
+post_install do |installer|
+  flutter_post_install(installer) if defined?(flutter_post_install)
+  
+    installer.generated_projects.each do |project|
+          project.targets.each do |target|
+              target.build_configurations.each do |config|
+                  config.build_settings['IPHONEOS_DEPLOYMENT_TARGET'] = '11.0'
+               end
+          end
+   end
+end

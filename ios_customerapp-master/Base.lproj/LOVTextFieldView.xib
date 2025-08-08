@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="21507" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="21505"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="LOVTextFieldView" customModule="StashFin" customModuleProvider="target">
+            <connections>
+                <outlet property="bgButton" destination="xbz-57-O0g" id="ex2-f1-chm"/>
+                <outlet property="containerVw" destination="iN0-l3-epB" id="2O2-WI-n4n"/>
+                <outlet property="customView" destination="j1e-EK-Kr2" id="ktY-Th-FL1"/>
+                <outlet property="dropDownBtn" destination="HtI-bi-7qS" id="Dtl-na-PnB"/>
+                <outlet property="textField" destination="rDB-JU-6lS" id="6cx-ts-osh"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view contentMode="scaleToFill" id="iN0-l3-epB">
+            <rect key="frame" x="0.0" y="0.0" width="393" height="55"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="j1e-EK-Kr2">
+                    <rect key="frame" x="0.0" y="10" width="393" height="45"/>
+                    <subviews>
+                        <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="rDB-JU-6lS">
+                            <rect key="frame" x="10" y="0.0" width="343" height="45"/>
+                            <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                            <textInputTraits key="textInputTraits"/>
+                            <connections>
+                                <outlet property="delegate" destination="-1" id="Mch-pS-E6T"/>
+                            </connections>
+                        </textField>
+                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="HtI-bi-7qS">
+                            <rect key="frame" x="358" y="10" width="25" height="25"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="25" id="L9y-AF-PHV"/>
+                                <constraint firstAttribute="width" secondItem="HtI-bi-7qS" secondAttribute="height" multiplier="1:1" id="nSa-Xk-JRy"/>
+                            </constraints>
+                            <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                            <state key="normal" image="downarrow"/>
+                            <connections>
+                                <action selector="dropDownAction:" destination="-1" eventType="touchUpInside" id="Inx-Kg-6MO"/>
+                            </connections>
+                        </button>
+                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="xbz-57-O0g">
+                            <rect key="frame" x="0.0" y="0.0" width="393" height="45"/>
+                            <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                            <connections>
+                                <action selector="onPressBgBtn:" destination="-1" eventType="touchUpInside" id="wmJ-je-DJx"/>
+                            </connections>
+                        </button>
+                    </subviews>
+                    <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    <constraints>
+                        <constraint firstItem="HtI-bi-7qS" firstAttribute="centerY" secondItem="rDB-JU-6lS" secondAttribute="centerY" id="0jK-iQ-Sk1"/>
+                        <constraint firstAttribute="trailing" secondItem="HtI-bi-7qS" secondAttribute="trailing" constant="10" id="5Jo-cX-MSm"/>
+                        <constraint firstAttribute="bottom" secondItem="rDB-JU-6lS" secondAttribute="bottom" id="EIK-nP-fcf"/>
+                        <constraint firstItem="xbz-57-O0g" firstAttribute="leading" secondItem="j1e-EK-Kr2" secondAttribute="leading" id="OKa-pp-xrr"/>
+                        <constraint firstAttribute="trailing" secondItem="xbz-57-O0g" secondAttribute="trailing" id="Wqx-Se-TQJ"/>
+                        <constraint firstItem="rDB-JU-6lS" firstAttribute="top" secondItem="j1e-EK-Kr2" secondAttribute="top" id="aU6-ff-9aL"/>
+                        <constraint firstItem="HtI-bi-7qS" firstAttribute="leading" secondItem="rDB-JU-6lS" secondAttribute="trailing" constant="5" id="adW-IC-rms"/>
+                        <constraint firstItem="rDB-JU-6lS" firstAttribute="leading" secondItem="j1e-EK-Kr2" secondAttribute="leading" constant="10" id="kzn-Nq-pHI"/>
+                        <constraint firstAttribute="height" constant="45" id="mK0-Nc-yoE"/>
+                        <constraint firstAttribute="bottom" secondItem="xbz-57-O0g" secondAttribute="bottom" id="rq4-zT-jHR"/>
+                        <constraint firstItem="xbz-57-O0g" firstAttribute="top" secondItem="j1e-EK-Kr2" secondAttribute="top" id="zlQ-fd-c0W"/>
+                    </constraints>
+                </view>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="vUN-kp-3ea"/>
+            <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+            <constraints>
+                <constraint firstAttribute="trailing" secondItem="j1e-EK-Kr2" secondAttribute="trailing" id="X94-wY-Xhb"/>
+                <constraint firstAttribute="bottom" secondItem="j1e-EK-Kr2" secondAttribute="bottom" id="pJr-dV-yS4"/>
+                <constraint firstAttribute="leading" secondItem="j1e-EK-Kr2" secondAttribute="leading" id="rML-fW-hYz"/>
+                <constraint firstItem="j1e-EK-Kr2" firstAttribute="top" secondItem="iN0-l3-epB" secondAttribute="top" constant="10" id="rsx-iN-hEb"/>
+            </constraints>
+            <freeformSimulatedSizeMetrics key="simulatedDestinationMetrics"/>
+            <point key="canvasLocation" x="107.63358778625954" y="23.943661971830988"/>
+        </view>
+    </objects>
+    <resources>
+        <image name="downarrow" width="15" height="9"/>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

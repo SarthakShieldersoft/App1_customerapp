@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="21507" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="21505"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view contentMode="scaleToFill" id="gg5-m9-sRR" customClass="FeeDetailsPopupView" customModule="StashFin" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="414" height="642"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="AXy-7G-wy9">
+                    <rect key="frame" x="0.0" y="48" width="414" height="594"/>
+                    <connections>
+                        <action selector="bgButtonClicked:" destination="gg5-m9-sRR" eventType="touchUpInside" id="vF7-kl-eYf"/>
+                    </connections>
+                </button>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="RDL-Dm-B9G">
+                    <rect key="frame" x="62" y="303.5" width="290" height="35"/>
+                    <subviews>
+                        <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="zWf-hn-ajI">
+                            <rect key="frame" x="0.0" y="0.0" width="290" height="35"/>
+                            <subviews>
+                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="bY0-ai-z7e">
+                                    <rect key="frame" x="0.0" y="0.0" width="290" height="35"/>
+                                    <constraints>
+                                        <constraint firstAttribute="height" relation="greaterThanOrEqual" constant="35" id="gv8-kk-1wH"/>
+                                    </constraints>
+                                    <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                    <nil key="textColor"/>
+                                    <nil key="highlightedColor"/>
+                                </label>
+                            </subviews>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="35" placeholder="YES" id="HGY-ha-5Tj"/>
+                            </constraints>
+                        </stackView>
+                    </subviews>
+                    <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    <constraints>
+                        <constraint firstAttribute="bottom" secondItem="zWf-hn-ajI" secondAttribute="bottom" id="dzu-jY-8wh"/>
+                        <constraint firstItem="zWf-hn-ajI" firstAttribute="top" secondItem="RDL-Dm-B9G" secondAttribute="top" id="jvf-PJ-t1u"/>
+                        <constraint firstAttribute="trailing" secondItem="zWf-hn-ajI" secondAttribute="trailing" id="uCA-eT-TOR"/>
+                        <constraint firstItem="zWf-hn-ajI" firstAttribute="leading" secondItem="RDL-Dm-B9G" secondAttribute="leading" id="zqk-mQ-D2p"/>
+                    </constraints>
+                </view>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="o6k-Mk-SEz"/>
+            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <constraints>
+                <constraint firstItem="AXy-7G-wy9" firstAttribute="top" secondItem="o6k-Mk-SEz" secondAttribute="top" id="5U2-2T-1FA"/>
+                <constraint firstItem="o6k-Mk-SEz" firstAttribute="bottom" secondItem="AXy-7G-wy9" secondAttribute="bottom" id="5xv-cF-mNH"/>
+                <constraint firstItem="o6k-Mk-SEz" firstAttribute="bottom" relation="greaterThanOrEqual" secondItem="RDL-Dm-B9G" secondAttribute="bottom" constant="70" id="Cla-Gh-wKe"/>
+                <constraint firstItem="RDL-Dm-B9G" firstAttribute="width" secondItem="gg5-m9-sRR" secondAttribute="width" multiplier="0.7" id="LNa-II-LXY"/>
+                <constraint firstItem="RDL-Dm-B9G" firstAttribute="centerX" secondItem="gg5-m9-sRR" secondAttribute="centerX" id="a5F-ek-qgL"/>
+                <constraint firstItem="RDL-Dm-B9G" firstAttribute="top" relation="greaterThanOrEqual" secondItem="o6k-Mk-SEz" secondAttribute="top" constant="70" id="lQt-0C-8e5"/>
+                <constraint firstItem="RDL-Dm-B9G" firstAttribute="centerY" secondItem="gg5-m9-sRR" secondAttribute="centerY" id="lbY-A3-cbW"/>
+                <constraint firstItem="o6k-Mk-SEz" firstAttribute="trailing" secondItem="AXy-7G-wy9" secondAttribute="trailing" id="vfI-EE-v0N"/>
+                <constraint firstItem="AXy-7G-wy9" firstAttribute="leading" secondItem="o6k-Mk-SEz" secondAttribute="leading" id="wnF-Ek-hQh"/>
+            </constraints>
+            <freeformSimulatedSizeMetrics key="simulatedDestinationMetrics"/>
+            <connections>
+                <outlet property="bgButton" destination="AXy-7G-wy9" id="VfC-vj-9kR"/>
+                <outlet property="popupView" destination="RDL-Dm-B9G" id="dhF-GY-HXJ"/>
+                <outlet property="stackView" destination="zWf-hn-ajI" id="b6G-Yq-cPM"/>
+                <outlet property="titleLabel" destination="bY0-ai-z7e" id="f7T-X7-F2f"/>
+            </connections>
+            <point key="canvasLocation" x="27.536231884057973" y="16.741071428571427"/>
+        </view>
+    </objects>
+</document>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="17506" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="17505"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="SupplementaryCardView" customModule="StashFin" customModuleProvider="target">
+            <connections>
+                <outlet property="cardImageView" destination="YU1-ck-gy9" id="JLC-gb-Pg8"/>
+                <outlet property="containerView" destination="gBe-hb-j7a" id="AxJ-Vf-xRL"/>
+                <outlet property="nextArrowButton" destination="zCx-Na-4aP" id="oot-A4-Nts"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view clearsContextBeforeDrawing="NO" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" id="gBe-hb-j7a">
+            <rect key="frame" x="0.0" y="0.0" width="381" height="227"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <subviews>
+                <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="supplementary_card_with_arrow" translatesAutoresizingMaskIntoConstraints="NO" id="YU1-ck-gy9">
+                    <rect key="frame" x="38" y="17" width="305" height="193"/>
+                    <constraints>
+                        <constraint firstAttribute="width" secondItem="YU1-ck-gy9" secondAttribute="height" multiplier="995:629" id="OMp-ea-rbH"/>
+                    </constraints>
+                </imageView>
+                <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="zCx-Na-4aP">
+                    <rect key="frame" x="298" y="165" width="40" height="40"/>
+                    <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    <constraints>
+                        <constraint firstAttribute="width" secondItem="zCx-Na-4aP" secondAttribute="height" multiplier="1:1" id="VQh-Xb-XnZ"/>
+                        <constraint firstAttribute="height" constant="40" id="vuW-CW-BQj"/>
+                    </constraints>
+                    <connections>
+                        <action selector="nextArrowButtonClicked:" destination="-1" eventType="touchUpInside" id="GHx-0k-sDN"/>
+                    </connections>
+                </button>
+            </subviews>
+            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <constraints>
+                <constraint firstItem="zCx-Na-4aP" firstAttribute="bottom" secondItem="YU1-ck-gy9" secondAttribute="bottom" constant="-5" id="1kY-H1-Z0D"/>
+                <constraint firstItem="YU1-ck-gy9" firstAttribute="width" secondItem="gBe-hb-j7a" secondAttribute="width" multiplier="0.8" id="5Xg-rZ-DKL"/>
+                <constraint firstItem="YU1-ck-gy9" firstAttribute="centerY" secondItem="gBe-hb-j7a" secondAttribute="centerY" id="9s0-q8-Euv"/>
+                <constraint firstItem="zCx-Na-4aP" firstAttribute="trailing" secondItem="YU1-ck-gy9" secondAttribute="trailing" constant="-5" id="kWq-ok-hiN"/>
+                <constraint firstItem="YU1-ck-gy9" firstAttribute="centerX" secondItem="gBe-hb-j7a" secondAttribute="centerX" id="uox-vZ-qkl"/>
+            </constraints>
+            <freeformSimulatedSizeMetrics key="simulatedDestinationMetrics"/>
+            <point key="canvasLocation" x="1264.4927536231885" y="-137.61160714285714"/>
+        </view>
+    </objects>
+    <resources>
+        <image name="supplementary_card_with_arrow" width="280" height="182"/>
+    </resources>
+</document>

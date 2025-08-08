@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="21507" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_0" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="21505"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--ScannerVC-->
+        <scene sceneID="s0d-6b-0kx">
+            <objects>
+                <viewController storyboardIdentifier="NFCScannerVC" useStoryboardIdentifierAsRestorationIdentifier="YES" id="Y6W-OH-hqX" customClass="NFCScannerVC" customModule="StashFin" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="5EZ-qb-Rvc">
+                        <rect key="frame" x="0.0" y="0.0" width="390" height="844"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="" textAlignment="center" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="LGI-0q-HO0">
+                                <rect key="frame" x="195" y="137" width="0.0" height="0.0"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="nfc_read_img" translatesAutoresizingMaskIntoConstraints="NO" id="QbM-ae-hi6">
+                                <rect key="frame" x="105" y="187" width="180" height="180"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" secondItem="QbM-ae-hi6" secondAttribute="height" multiplier="1:1" id="V2a-Dj-f0X"/>
+                                    <constraint firstAttribute="height" constant="180" id="Vgq-PU-MAl"/>
+                                </constraints>
+                            </imageView>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="ac4-2k-MI1" customClass="NextButtonView" customModule="StashFin" customModuleProvider="target">
+                                <rect key="frame" x="20" y="745" width="350" height="45"/>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="45" id="uuW-Ya-Jr3"/>
+                                </constraints>
+                            </view>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="vDu-zF-Fre"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="ac4-2k-MI1" firstAttribute="centerX" secondItem="vDu-zF-Fre" secondAttribute="centerX" id="AIo-4N-noo"/>
+                            <constraint firstItem="QbM-ae-hi6" firstAttribute="top" secondItem="LGI-0q-HO0" secondAttribute="bottom" constant="50" id="CWf-6K-YXi"/>
+                            <constraint firstItem="QbM-ae-hi6" firstAttribute="centerX" secondItem="vDu-zF-Fre" secondAttribute="centerX" id="Fa9-wa-KCH"/>
+                            <constraint firstItem="vDu-zF-Fre" firstAttribute="trailing" relation="greaterThanOrEqual" secondItem="LGI-0q-HO0" secondAttribute="trailing" id="I4t-FZ-2ec"/>
+                            <constraint firstItem="ac4-2k-MI1" firstAttribute="leading" secondItem="vDu-zF-Fre" secondAttribute="leading" constant="20" id="N0O-fM-1nb"/>
+                            <constraint firstItem="LGI-0q-HO0" firstAttribute="centerX" secondItem="vDu-zF-Fre" secondAttribute="centerX" id="g8l-we-nj5"/>
+                            <constraint firstItem="vDu-zF-Fre" firstAttribute="bottom" secondItem="ac4-2k-MI1" secondAttribute="bottom" constant="20" id="m23-2l-QIU"/>
+                            <constraint firstItem="ac4-2k-MI1" firstAttribute="top" relation="greaterThanOrEqual" secondItem="QbM-ae-hi6" secondAttribute="bottom" constant="10" id="oLk-m8-IpN"/>
+                            <constraint firstItem="LGI-0q-HO0" firstAttribute="leading" relation="greaterThanOrEqual" secondItem="vDu-zF-Fre" secondAttribute="leading" id="r5f-5x-3Oe"/>
+                            <constraint firstItem="LGI-0q-HO0" firstAttribute="top" secondItem="vDu-zF-Fre" secondAttribute="top" constant="90" id="s7Y-ry-F3L"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="msgLbl" destination="LGI-0q-HO0" id="KGo-Cf-Fo7"/>
+                        <outlet property="startScanBtn" destination="ac4-2k-MI1" id="7Fp-4p-EHh"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Ief-a0-LHa" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="95" y="4"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="nfc_read_img" width="797" height="873"/>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>
